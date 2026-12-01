@@ -1,5 +1,5 @@
--- Auto-generated from wago.tools db2 exports (build 12.1.5.70961). Do not edit by hand.
--- 84043 unique (name, icon) pairs. Updated daily by the iconsearch-module Lambda in PeaversAddonDataSupplier.
+-- Auto-generated from wago.tools db2 exports (build 12.1.7.71138). Do not edit by hand.
+-- 84708 unique (name, icon) pairs. Updated daily by the iconsearch-module Lambda in PeaversAddonDataSupplier.
 local _, addonTable = ...
 
 addonTable.ItemIconData = addonTable.ItemIconData or {}
@@ -310,6 +310,7 @@ D[#D + 1] = [==[
 237486:Abaddon	sword 2h weapon
 427630:Abalone Plate Armor	plate chest
 424823:Abalone-Linked Robes	cloth chest robe
+3736876:Abandoned Builder's Hatchet	axe 1h weapon
 925571:Abandoned Dark Iron Cudgel	mace 1h weapon
 922361:Abandoned Dark Iron Glaive	polearm 2h weapon
 925570:Abandoned Dark Iron Greataxe	axe 2h weapon
@@ -320,12 +321,16 @@ D[#D + 1] = [==[
 930040:Abandoned Dark Iron Skullthumper	mace 1h weapon
 924155:Abandoned Dark Iron Staff	staff 2h weapon
 135349:Abandoned Greatsword	sword 2h weapon
+3736885:Abandoned Headsman's Blade	sword 2h weapon
 133106:Abandoned Hood	cloth head helm helmet
 457943:Abandoned Leggings	mail legs pants
 350651:Abandoned Miner's Pants	mail legs pants
+3737009:Abandoned Poacher's Shortbow	bow ranged weapon
+3736922:Abandoned Soldier's Warmaul	mace 2h weapon
 801141:Abandoned Spaulders of Arrowflight	mail shoulder shoulders spaulders pauldrons
 801141:Abandoned Spaulders of Renewal	mail shoulder shoulders spaulders pauldrons
 135135:Abandoned Spear	polearm 2h weapon
+3736888:Abandoned Veteran's Bootknife	dagger weapon
 660748:Abandoned Zandalari Arrowlinks	mail waist belt
 793151:Abandoned Zandalari Bucklebreaker	plate waist belt
 795958:Abandoned Zandalari Firecord	cloth waist belt
@@ -868,6 +873,7 @@ D[#D + 1] = [==[
 4227435:Alchemist's Bandolier	cloth back cloak cape
 4517353:Alchemist's Brilliant Mixing Rod
 4517354:Alchemist's Hat
+8462692:Alchemist's Research Kit	cosmetic back cloak cape
 4517353:Alchemist's Sturdy Mixing Rod
 135344:Alcor's Sunrazor	dagger weapon
 132608:Aldor Ceremonial Wraps	cloth wrist bracers
@@ -1163,16 +1169,16 @@ D[#D + 1] = [==[
 604461:Amber-Starched Robes	cloth chest robe
 615301:Ambered Greatstaff	staff 2h weapon
 7259232:Amberfrond Bracers	mail wrist bracers
-7651174:Ambermill Rebel Belt	cosmetic waist belt
-7566906:Ambermill Rebel Boltshot	crossbow ranged weapon
-7516858:Ambermill Rebel Bonecracker	mace 1h weapon
-7651175:Ambermill Rebel Boots	cosmetic feet boots
-7651172:Ambermill Rebel Bowler	cosmetic head helm helmet
-7651176:Ambermill Rebel Bracer	cosmetic wrist bracers
-7651171:Ambermill Rebel Coat	cosmetic chest
-7519638:Ambermill Rebel Knuckleblades	fist weapon
-7651173:Ambermill Rebel Leggings	cosmetic legs pants
-7651173:Ambermill Rebel Pants	cosmetic legs pants
+7566906:Ambermill Defender's Boltshot	crossbow ranged weapon
+7516858:Ambermill Defender's Bonecracker	mace 1h weapon
+7519638:Ambermill Defender's Claws	fist weapon
+7651174:Ambermill Traveler's Belt	cosmetic waist belt
+7651175:Ambermill Traveler's Boots	cosmetic feet boots
+7651172:Ambermill Traveler's Bowler	cosmetic head helm helmet
+7651176:Ambermill Traveler's Bracer	cosmetic wrist bracers
+7651171:Ambermill Traveler's Coat	cosmetic chest
+7651173:Ambermill Traveler's Leggings	cosmetic legs pants
+7651173:Ambermill Traveler's Pants	cosmetic legs pants
 588362:Ambermist Cord	cloth waist belt
 588364:Ambermist Cuffs	cloth wrist bracers
 588366:Ambermist Gloves	cloth hands gloves gauntlets
@@ -1408,7 +1414,10 @@ D[#D + 1] = [==[
 465110:Ancient Beth'moran Cloak	cloth back cloak cape
 133757:Ancient Bloodmoon Cloak	cloth back cloak cape
 135496:Ancient Bone Bow	bow ranged weapon
+134559:Ancient Bone Fetish	offhand held
 136205:Ancient Bone Mace	mace 1h weapon
+332403:Ancient Bone Sledge	mace 2h weapon
+329349:Ancient Bone Wall	shield offhand
 3555127:Ancient Brokensoul Bands	plate wrist bracers
 132632:Ancient Chestpiece	mail chest
 1733401:Ancient Chronicler's Focus	offhand held
@@ -1471,6 +1480,7 @@ D[#D + 1] = [==[
 135040:Ancient Pauldrons	mail shoulder shoulders spaulders pauldrons
 133327:Ancient Pendant of Arathor	neck necklace
 341560:Ancient Polar Bear Hide	cloth chest robe
+135695:Ancient Predator's Sacrificial Blade	dagger weapon
 4200096:Ancient Protector's Broadsword	sword 2h weapon
 3790062:Ancient Protector's Pulverizer	mace 2h weapon
 135394:Ancient Qiraji Ripper	sword 1h weapon
@@ -1910,6 +1920,7 @@ D[#D + 1] = [==[
 135553:Arbalest Crossbow	crossbow ranged weapon
 512963:Arbalest of Erupting Fury	crossbow ranged weapon
 3166683:Arbalest of the Colossal Predator	crossbow ranged weapon
+135550:Arbalest's Crossbow	crossbow ranged weapon
 135321:Arbiter's Blade	sword 1h weapon
 135324:Arbiter's Blade	sword 1h weapon
 1053495:Arborcidal Peon's Chopper	axe 1h weapon
@@ -3634,6 +3645,7 @@ D[#D + 1] = [==[
 135657:Azure Lightblade	dagger weapon
 6237140:Azure Lunar Firewhacker	mace 1h weapon
 6237460:Azure Lunar Lantern	offhand held
+8356192:Azure Mage Hunter's Rune Circle
 135303:Azure Magus' Blade	sword 1h weapon
 135033:Azure Moon Amice	cloth shoulder shoulders spaulders pauldrons
 132395:Azure Nexus Crescent	axe 2h weapon
@@ -4100,10 +4112,6 @@ D[#D + 1] = [==[
 6878518:Banshee's Chilling Grip	cosmetic hands gloves gauntlets
 6878520:Banshee's Chilling Veil	cosmetic head helm helmet
 6878517:Banshee's Chilling Vestment	cosmetic chest
-6885680:Banshee's Sickly Chestplate	cosmetic chest
-6878518:Banshee's Sickly Grip	cosmetic hands gloves gauntlets
-6878520:Banshee's Sickly Veil	cosmetic head helm helmet
-6878517:Banshee's Sickly Vestment	cosmetic chest
 132963:Banshee's Touch	plate hands gloves gauntlets
 134964:Baobab Fruit Shell	shield offhand
 4069714:Bar-Fusan's Hackblade	sword 2h weapon
@@ -6335,9 +6343,11 @@ D[#D + 1] = [==[
 973892:Blood-Binder Chestguard	leather chest
 132590:Blood-Caked Stompers	plate feet boots
 424825:Blood-Collector Helm	cloth head helm helmet
+6795733:Blood-Cursed Ritual Cauldron	cosmetic back cloak cape
 135033:Blood-Cursed Shoulderpads	cloth shoulder shoulders spaulders pauldrons
 1627239:Blood-Drenched Bindings	cloth wrist bracers
 1875081:Blood-Drenched Robes	cloth chest robe
+3486356:Blood-Drenched Sword	sword 2h weapon
 336771:Blood-Drinker's Belt	mail waist belt
 336771:Blood-Drinker's Girdle	mail waist belt
 3616005:Blood-Dyed Bonesaw	dagger weapon
@@ -6351,6 +6361,7 @@ D[#D + 1] = [==[
 337685:Blood-Soaked Saronite Stompers	plate feet boots
 1122346:Blood-Spattered Gauntlets	plate hands gloves gauntlets
 3527517:Blood-Spattered Gloves of Death	cloth hands gloves gauntlets
+5228146:Blood-Spattered Ritual Cap	cosmetic head helm helmet
 1526632:Blood-Spattered Scale	trinket
 135096:Blood-Spattered Spaulders	plate shoulder shoulders spaulders pauldrons
 134666:Blood-Stained Chain Leggings	mail legs pants
@@ -7534,6 +7545,8 @@ D[#D + 1] = [==[
 135042:Bonespike Shoulder	mail shoulder shoulders spaulders pauldrons
 1043737:Bonesplitter Dreadcloak	cloth back cloak cape
 1550786:Bonespur Studded Legwraps	leather legs pants
+8526331:Bonestalker's Bone Crusher	mace 2h weapon
+8526319:Bonestalker's Bonesaw	sword 2h weapon
 946679:Bonetooth Longbow	bow ranged weapon
 133766:Bonetusk Greatcloak	cloth back cloak cape
 132503:Boneweave Girdle	mail waist belt
@@ -9257,12 +9270,72 @@ D[#D + 1] = [==[
 134632:Brutal Gladiator's Wyrmhide Legguards	leather legs pants
 135113:Brutal Gladiator's Wyrmhide Spaulders	leather shoulder shoulders spaulders pauldrons
 132646:Brutal Gladiator's Wyrmhide Tunic	leather chest
+8572716:Brutal Gold Backpack	cosmetic back cloak cape
+8586368:Brutal Gold Belt	cosmetic waist belt
+8572143:Brutal Gold Bulwark	shield offhand
+8586363:Brutal Gold Chestpiece	cosmetic chest
+8586362:Brutal Gold Cloak	cosmetic back cloak cape
+8586364:Brutal Gold Gauntlets	cosmetic hands gloves gauntlets
+8586365:Brutal Gold Helm	cosmetic head helm helmet
+8586366:Brutal Gold Leggings	cosmetic legs pants
+8586366:Brutal Gold Legguards	cosmetic legs pants
+8586367:Brutal Gold Pauldrons	cosmetic shoulder shoulders spaulders pauldrons
+8583857:Brutal Gold Polearm	polearm 2h weapon
+8583857:Brutal Gold Staff	staff 2h weapon
+8586369:Brutal Gold Treads	cosmetic feet boots
+8575547:Brutal Golden Axe	axe 1h weapon
+8575025:Brutal Golden Greataxe	axe 2h weapon
 3578196:Brutal Grasp
 132629:Brutal Hauberk	plate chest
 133070:Brutal Helm	plate head helm helmet
+8575547:Brutal Iron Axe	axe 1h weapon
+8572716:Brutal Iron Backpack	cosmetic back cloak cape
+8586368:Brutal Iron Belt	cosmetic waist belt
+8572143:Brutal Iron Bulwark	shield offhand
+8586363:Brutal Iron Chestpiece	cosmetic chest
+8586362:Brutal Iron Cloak	cosmetic back cloak cape
+8586364:Brutal Iron Gauntlets	cosmetic hands gloves gauntlets
+8575025:Brutal Iron Greataxe	axe 2h weapon
+8586365:Brutal Iron Helm	cosmetic head helm helmet
+8586366:Brutal Iron Leggings	cosmetic legs pants
+8586366:Brutal Iron Legguards	cosmetic legs pants
+8586367:Brutal Iron Pauldrons	cosmetic shoulder shoulders spaulders pauldrons
+8583857:Brutal Iron Polearm	polearm 2h weapon
+8583857:Brutal Iron Staff	staff 2h weapon
+8586369:Brutal Iron Treads	cosmetic feet boots
 134583:Brutal Legguards	plate legs pants
 2065620:Brutal Projectiles
 135163:Brutal Scar-Limb	staff 2h weapon
+8575547:Brutal Silver Axe	axe 1h weapon
+8572716:Brutal Silver Backpack	cosmetic back cloak cape
+8586368:Brutal Silver Belt	cosmetic waist belt
+8572143:Brutal Silver Bulwark	shield offhand
+8586363:Brutal Silver Chestpiece	cosmetic chest
+8586362:Brutal Silver Cloak	cosmetic back cloak cape
+8586364:Brutal Silver Gauntlets	cosmetic hands gloves gauntlets
+8575025:Brutal Silver Greataxe	axe 2h weapon
+8586365:Brutal Silver Helm	cosmetic head helm helmet
+8586366:Brutal Silver Leggings	cosmetic legs pants
+8586366:Brutal Silver Legguards	cosmetic legs pants
+8586367:Brutal Silver Pauldrons	cosmetic shoulder shoulders spaulders pauldrons
+8583857:Brutal Silver Polearm	polearm 2h weapon
+8583857:Brutal Silver Staff	staff 2h weapon
+8586369:Brutal Silver Treads	cosmetic feet boots
+8575547:Brutal Steel Axe	axe 1h weapon
+8572716:Brutal Steel Backpack	cosmetic back cloak cape
+8586368:Brutal Steel Belt	cosmetic waist belt
+8572143:Brutal Steel Bulwark	shield offhand
+8586363:Brutal Steel Chestpiece	cosmetic chest
+8586362:Brutal Steel Cloak	cosmetic back cloak cape
+8586364:Brutal Steel Gauntlets	cosmetic hands gloves gauntlets
+8575025:Brutal Steel Greataxe	axe 2h weapon
+8586365:Brutal Steel Helm	cosmetic head helm helmet
+8586366:Brutal Steel Leggings	cosmetic legs pants
+8586366:Brutal Steel Legguards	cosmetic legs pants
+8586367:Brutal Steel Pauldrons	cosmetic shoulder shoulders spaulders pauldrons
+8583857:Brutal Steel Polearm	polearm 2h weapon
+8583857:Brutal Steel Staff	staff 2h weapon
+8586369:Brutal Steel Treads	cosmetic feet boots
 4633272:Brutal Tramplers	plate feet boots
 1377132:Brutal Vitality
 132408:Brutal War Axe	axe 2h weapon
@@ -15228,6 +15301,7 @@ D[#D + 1] = [==[
 135276:Crude Bastard Sword	sword 2h weapon
 135423:Crude Battle Axe	axe 2h weapon
 132962:Crude Discolored Battlegrips	plate hands gloves gauntlets
+926213:Crude Ogre Cleaver	sword 2h weapon
 132410:Crude Throwing Axe	thrown weapon
 135417:Crude Umbrafen Blade	sword 2h weapon
 135325:Cruel Barb	sword 1h weapon
@@ -15616,6 +15690,7 @@ D[#D + 1] = [==[
 132613:Crusader's Armguards	mail wrist bracers
 132628:Crusader's Armor	mail chest
 132493:Crusader's Belt	mail waist belt
+5328751:Crusader's Blade	sword 2h weapon
 3486356:Crusader's Blade of the Ember Court	sword 2h weapon
 132588:Crusader's Boots	mail feet boots
 7319704:Crusader's Citrine Blade	sword 1h weapon
@@ -16070,6 +16145,11 @@ D[#D + 1] = [==[
 134905:Cursed Stone Idol	trinket
 133694:Cursed Vision of Sargeras	leather head helm helmet
 1391729:Cursed Warden's Keepsake	finger ring
+3549050:Cursed Wood-Haunt's Bleached Mask	cosmetic head helm helmet
+3549050:Cursed Wood-Haunt's Bloody Mask	cosmetic head helm helmet
+3549050:Cursed Wood-Haunt's Carved Mask	cosmetic head helm helmet
+3549050:Cursed Wood-Haunt's Charred Mask	cosmetic head helm helmet
+3549050:Cursed Wood-Haunt's Mossy Mask	cosmetic head helm helmet
 1035872:Cursefeather Cloak	cloth back cloak cape
 1712022:Curseform Sickle	warglaive weapon
 1113074:Curseheart's Cowl	cloth head helm helmet
@@ -18879,6 +18959,10 @@ D[#D + 1] = [==[
 801015:Do-tharak, the Swordbreaker	sword 1h weapon
 1733692:Doc's Air-Cushioned Boots	leather feet boots
 132492:Doc's Belt	mail waist belt
+6892594:Dockside Smuggler's Coat	cosmetic chest
+6892595:Dockside Smuggler's Kilt	cosmetic legs pants
+6892594:Dockside Smuggler's Longcoat	cosmetic chest robe
+1698808:Dockside Smuggler's Pants	cosmetic legs pants
 2447729:Docksplitter Siege Hook	polearm 2h weapon
 1518065:Dockthrasher Cinch	cloth waist belt
 1698637:Dockyard Axe	axe 1h weapon
@@ -19921,7 +20005,9 @@ D[#D + 1] = [==[
 4049320:Draconium Great Mace	mace 2h weapon
 4060404:Draconium Knuckles	fist weapon
 4615799:Draconium Leatherworker's Knife
-1529272:Draconium Leatherworker's Toolset
+1529272:Draconium Leatherworker's Toolset]==]
+
+D[#D + 1] = [==[
 4871338:Draconium Needle Set
 4202228:Draconium Pickaxe
 4208142:Draconium Sickle
@@ -20005,9 +20091,7 @@ D[#D + 1] = [==[
 135665:Dragonfang Blade	dagger weapon
 4624639:Dragonfire Bomb Dispenser	trinket
 519399:Dragonfire Gloves	mail hands gloves gauntlets
-528948:Dragonfire Orb	offhand held]==]
-
-D[#D + 1] = [==[
+528948:Dragonfire Orb	offhand held
 132463:Dragonflayer Hatchet	axe 1h weapon
 132610:Dragonflayer Seer's Bindings	mail wrist bracers
 535824:Dragonflayer Vest	mail chest
@@ -21659,6 +21743,10 @@ D[#D + 1] = [==[
 1723696:Drust-Speaker's Pathfinder	offhand held
 1981725:Drust-Thatched Wristwraps	cloth wrist bracers
 3580526:Drustlord's Greataxe	axe 2h weapon
+1733695:Drustvar Smuggler's Coat	cosmetic chest
+6892595:Drustvar Smuggler's Kilt	cosmetic legs pants
+6892594:Drustvar Smuggler's Longcoat	cosmetic chest robe
+1698808:Drustvar Smuggler's Pants	cosmetic legs pants
 7210323:Drustvar Winter Belt	cosmetic waist belt
 7210324:Drustvar Winter Boots	cosmetic feet boots
 7210325:Drustvar Winter Cloak	cosmetic back cloak cape
@@ -21672,6 +21760,7 @@ D[#D + 1] = [==[
 3580527:Drustwrought Scythe	staff 2h weapon
 1694053:Drustwrought Spellstaff	staff 2h weapon
 135010:Dry Moss Tunic	leather chest
+7476067:Dryad Polearm	polearm 2h weapon
 135469:Dryad's Wand	wand weapon
 132612:Dryad's Wrist Bindings	cloth wrist bracers
 134586:Dryleaf Pants	cloth legs pants
@@ -24607,6 +24696,20 @@ D[#D + 1] = [==[
 135040:Expedition Shoulderguards	leather shoulder shoulders spaulders pauldrons
 3056991:Expedition Supply Kit
 135008:Expedition Tunic	leather chest
+5559626:Expedition's Saltstained Belt	cosmetic waist belt
+5581325:Expedition's Saltstained Blunderbuss	gun ranged weapon
+5559627:Expedition's Saltstained Boots	cosmetic feet boots
+5559631:Expedition's Saltstained Cap	cosmetic head helm helmet
+5580802:Expedition's Saltstained Cleaver	axe 1h weapon
+5559629:Expedition's Saltstained Cloak	cosmetic back cloak cape
+5559628:Expedition's Saltstained Cuffs	cosmetic wrist bracers
+5581649:Expedition's Saltstained Cutlass	sword 1h weapon
+5559630:Expedition's Saltstained Glove	cosmetic hands gloves gauntlets
+5581315:Expedition's Saltstained Greatsword	sword 2h weapon
+5559634:Expedition's Saltstained Mantle	cosmetic shoulder shoulders spaulders pauldrons
+5559632:Expedition's Saltstained Pants	cosmetic legs pants
+5581310:Expedition's Saltstained Stave	staff 2h weapon
+5559633:Expedition's Saltstained Tunic	cosmetic chest
 3736874:Expeditionary Axe	axe 1h weapon
 5730502:Expeditionary Belt	mail waist belt
 5370786:Expeditionary Blade	sword 1h weapon
@@ -25026,6 +25129,11 @@ D[#D + 1] = [==[
 135482:Fading Glow	wand weapon
 132940:Fading Handwraps	cloth hands gloves gauntlets
 461126:Fading Violet Sandals	leather feet boots
+6367947:Fae Courier's Gavel	mace 1h weapon
+6382093:Fae Courier's Longbow	bow ranged weapon
+6375994:Fae Courier's Polearm	polearm 2h weapon
+6367054:Fae Courier's Sword	sword 1h weapon
+6369063:Fae Courier's Wand	wand weapon
 3528275:Fae Fermata
 1354190:Fae Revel Masque	cosmetic head helm helmet
 3580525:Faeflayer's Hatchet	axe 1h weapon
@@ -25087,6 +25195,22 @@ D[#D + 1] = [==[
 132964:Faith Bearer's Gauntlets	plate hands gloves gauntlets
 132560:Faith Healer's Boots	cloth feet boots
 971289:Faith's Crucible	trinket
+6878507:Faith-Cursed Boots	cosmetic feet boots
+6885680:Faith-Cursed Chestplate	cosmetic chest
+6878534:Faith-Cursed Cinch	cosmetic waist belt
+6878533:Faith-Cursed Epaulets	cosmetic shoulder shoulders spaulders pauldrons
+6733760:Faith-Cursed Gavel	mace 1h weapon
+6842075:Faith-Cursed Graveblade	sword 2h weapon
+6878531:Faith-Cursed Leggings	cosmetic legs pants
+6736717:Faith-Cursed Longshot	bow ranged weapon
+6736716:Faith-Cursed Quiver	cloth back cloak cape
+6758269:Faith-Cursed Rune Glaives	warglaive weapon
+6878516:Faith-Cursed Shroud	cosmetic back cloak cape
+6840929:Faith-Cursed Stone Blade	sword 1h weapon
+6878518:Faith-Cursed Touch	cosmetic hands gloves gauntlets
+6878520:Faith-Cursed Veil	cosmetic head helm helmet
+6878517:Faith-Cursed Vestment	cosmetic chest
+6792410:Faith-Cursed Wand	wand weapon
 132537:Faithful Footguards	mail feet boots
 237453:Faithful Shield	shield offhand
 3136453:Faithful Sidearm	dagger weapon
@@ -25137,13 +25261,18 @@ D[#D + 1] = [==[
 3155390:Fallen Ascendant's Bulwark	shield offhand
 1627663:Fallen Avenger's Amice	cloth shoulder shoulders spaulders pauldrons
 427631:Fallen Brotherhood Gauntlets	plate hands gloves gauntlets
+3736977:Fallen Cultist's Blood-Glaive	warglaive weapon
 237452:Fallen Dalaran Defender	shield offhand
 1107167:Fallen Defender of Argus	shield offhand
+3736884:Fallen Defender's Shortsword	sword 1h weapon
 3386277:Fallen Disciple's Cloak	cloth back cloak cape
 4700796:Fallen Drake's Bonesplitter	axe 1h weapon
 3527505:Fallen Empress's Cord	cloth waist belt
+3736874:Fallen Executioner's Axe	axe 1h weapon
 5178362:Fallen Flame's Crown	leather head helm helmet
 7232475:Fallen Grunt's Mantle	leather shoulder shoulders spaulders pauldrons
+3736879:Fallen Guardsman's Buckler	shield offhand
+3736882:Fallen Hunter's Kukri	sword 1h weapon
 7384532:Fallen King's Cuffs	mail wrist bracers
 135133:Fallen Knight's Ranseur	polearm 2h weapon
 336780:Fallen Lord's Handguards	plate hands gloves gauntlets
@@ -28224,6 +28353,13 @@ D[#D + 1] = [==[
 7464169:Forest Dweller's Dawn Staff	staff 2h weapon
 7464169:Forest Dweller's Glowcap Staff	staff 2h weapon
 7464169:Forest Dweller's Mossy Staff	staff 2h weapon
+6379093:Forest Dweller's Muddied Belt	cosmetic waist belt
+6379097:Forest Dweller's Muddied Boots	cosmetic feet boots
+6379092:Forest Dweller's Muddied Cap	cosmetic head helm helmet
+6379094:Forest Dweller's Muddied Glove	cosmetic hands gloves gauntlets
+6379091:Forest Dweller's Muddied Mantle	cosmetic shoulder shoulders spaulders pauldrons
+6379096:Forest Dweller's Muddied Pants	cosmetic legs pants
+6379095:Forest Dweller's Muddied Tunic	cosmetic chest
 6379093:Forest Dweller's Rooted Belt	cosmetic waist belt
 6379097:Forest Dweller's Rooted Boots	cosmetic feet boots
 6379092:Forest Dweller's Rooted Cap	cosmetic head helm helmet
@@ -28720,6 +28856,7 @@ D[#D + 1] = [==[
 609746:Forgotten Boots	leather feet boots
 536821:Forgotten Bow of the Banshee	bow ranged weapon
 609751:Forgotten Britches	leather legs pants
+3736883:Forgotten Butcher's Crudeblade	sword 1h weapon
 948228:Forgotten Champion's Blade	sword 2h weapon
 921908:Forgotten Conservatory Amice	cloth shoulder shoulders spaulders pauldrons
 921905:Forgotten Conservatory Gloves	cloth hands gloves gauntlets
@@ -28729,6 +28866,7 @@ D[#D + 1] = [==[
 921901:Forgotten Conservatory Sash	cloth waist belt
 921902:Forgotten Conservatory Slippers	cloth feet boots
 921903:Forgotten Conservatory Wristwraps	cloth wrist bracers
+3736923:Forgotten Craftsman's Workmace	mace 1h weapon
 7704736:Forgotten Eidolon's Dagger	dagger weapon
 255126:Forgotten Farstrider's Insignia	trinket
 1066991:Forgotten Fel-Shard Talon	dagger weapon
@@ -28746,6 +28884,7 @@ D[#D + 1] = [==[
 132944:Forgotten Peacekeeper Gauntlets	plate hands gloves gauntlets
 134680:Forgotten Peacekeeper Leggings	plate legs pants
 135051:Forgotten Peacekeeper Shoulders	plate shoulder shoulders spaulders pauldrons
+3736886:Forgotten Protector's Claymore	sword 2h weapon
 3514677:Forgotten Pursuer's Cowl	mail head helm helmet
 3527523:Forgotten Shade's Shawl	cloth chest robe
 133087:Forgotten Shadow Hood	cloth head helm helmet
@@ -28757,6 +28896,7 @@ D[#D + 1] = [==[
 3734531:Forgotten Venthyr Winged Kris	dagger weapon
 135387:Forgotten Vindicator's Blade	sword 1h weapon
 609745:Forgotten Waistband	leather waist belt
+3736978:Forgotten Wanderer's Crook	staff 2h weapon
 132611:Forgotten Wraps	cloth wrist bracers
 3136453:Forked Blade of Fortitude	dagger weapon
 132330:Forked Shuriken	thrown weapon
@@ -32455,6 +32595,338 @@ D[#D + 1] = [==[
 132948:Glyphed Mitts	leather hands gloves gauntlets
 6926622:Glyphs of Fallen Storms	leather shoulder shoulders spaulders pauldrons
 383597:Glyphtrace Ritual Knife	dagger weapon
+1726329:GM3 Belt	mail waist belt
+1733691:GM3 Belt	leather waist belt mail
+1941307:GM3 Belt	leather waist belt
+1959495:GM3 Belt	mail waist belt
+2902637:GM3 Belt	leather waist belt
+2978241:GM3 Belt	leather waist belt
+3036530:GM3 Belt	mail waist belt
+3235300:GM3 Belt	leather waist belt
+3450152:GM3 Belt	leather waist belt
+3564685:GM3 Belt	leather waist belt
+3565978:GM3 Belt	mail waist belt
+3571625:GM3 Belt	mail waist belt
+3597165:GM3 Belt	mail waist belt
+3949983:GM3 Belt	mail waist belt
+3994713:GM3 Belt	leather waist belt
+4185383:GM3 Belt	mail waist belt
+4291720:GM3 Belt	leather waist belt
+5167087:GM3 Belt	mail waist belt
+5178357:GM3 Belt	leather waist belt
+5648227:GM3 Belt	mail waist belt
+1698802:GM3 Boots	mail feet boots
+1726330:GM3 Boots	mail feet boots
+1733692:GM3 Boots	leather feet boots
+1941308:GM3 Boots	leather feet boots
+1959496:GM3 Boots	mail feet boots
+2902638:GM3 Boots	leather feet boots
+2978242:GM3 Boots	leather feet boots
+3036531:GM3 Boots	mail feet boots
+3235301:GM3 Boots	leather feet boots
+3450153:GM3 Boots	leather feet boots
+3564687:GM3 Boots	leather feet boots
+3565980:GM3 Boots	mail feet boots
+3571636:GM3 Boots	mail feet boots
+3597166:GM3 Boots	mail feet boots
+3949984:GM3 Boots	mail feet boots
+3994714:GM3 Boots	leather feet boots
+4185384:GM3 Boots	mail feet boots
+4291721:GM3 Boots	leather feet boots
+5167088:GM3 Boots	mail feet boots
+5178358:GM3 Boots	leather feet boots
+5648228:GM3 Boots	mail feet boots
+1698808:GM3 Breeches	mail legs pants
+1726335:GM3 Breeches	mail legs pants
+1733698:GM3 Breeches	leather legs pants
+1941313:GM3 Breeches	leather legs pants
+1959502:GM3 Breeches	mail legs pants
+2902644:GM3 Breeches	leather legs pants
+2978247:GM3 Breeches	leather legs pants
+3036537:GM3 Breeches	mail legs pants
+3235307:GM3 Breeches	leather legs pants
+3450159:GM3 Breeches	leather legs pants
+3564699:GM3 Breeches	leather legs pants
+3565992:GM3 Breeches	mail legs pants
+3571642:GM3 Breeches	mail legs pants
+3597172:GM3 Breeches	mail legs pants
+3949988:GM3 Breeches	mail legs pants
+3994718:GM3 Breeches	leather legs pants
+4185390:GM3 Breeches	mail legs pants
+4291727:GM3 Breeches	leather legs pants
+5167094:GM3 Breeches	mail legs pants
+5178363:GM3 Breeches	leather legs pants
+5648233:GM3 Breeches	mail legs pants
+1698805:GM3 Chest	cloth chest robe
+1981726:GM3 Chest	cloth chest robe
+2973326:GM3 Chest	cloth chest robe
+3048006:GM3 Chest	cloth chest robe
+3384497:GM3 Chest	cloth chest robe
+3449584:GM3 Chest	cloth chest robe
+3582642:GM3 Chest	cloth chest
+3884555:GM3 Chest	cosmetic chest
+3946770:GM3 Chest	cloth chest robe
+3950479:GM3 Chest	cosmetic chest
+3950487:GM3 Chest	cosmetic chest robe
+4073851:GM3 Chest	cloth chest robe
+1698801:GM3 Cord	cloth waist belt
+1981724:GM3 Cord	cloth waist belt
+2973322:GM3 Cord	cloth waist belt
+3048002:GM3 Cord	cloth waist belt
+3384483:GM3 Cord	cloth waist belt
+3449576:GM3 Cord	cloth waist belt
+3582638:GM3 Cord	cloth waist belt
+3884524:GM3 Cord	cosmetic waist belt
+3946767:GM3 Cord	cloth waist belt
+3950475:GM3 Cord	cosmetic waist belt
+3950483:GM3 Cord	cosmetic waist belt
+4073843:GM3 Cord	cloth waist belt
+1698806:GM3 Gloves	cloth hands gloves gauntlets mail
+1726333:GM3 Gloves	mail hands gloves gauntlets
+1733696:GM3 Gloves	leather hands gloves gauntlets
+1941311:GM3 Gloves	leather hands gloves gauntlets
+1959500:GM3 Gloves	mail hands gloves gauntlets
+1981731:GM3 Gloves	cloth hands gloves gauntlets
+2902642:GM3 Gloves	leather hands gloves gauntlets
+2973328:GM3 Gloves	cloth hands gloves gauntlets
+2978245:GM3 Gloves	leather hands gloves gauntlets
+3036535:GM3 Gloves	mail hands gloves gauntlets
+3048007:GM3 Gloves	cloth hands gloves gauntlets
+3235305:GM3 Gloves	leather hands gloves gauntlets
+3384491:GM3 Gloves	cloth hands gloves gauntlets
+3449581:GM3 Gloves	cloth hands gloves gauntlets
+3450157:GM3 Gloves	leather hands gloves gauntlets
+3564695:GM3 Gloves	leather hands gloves gauntlets
+3565988:GM3 Gloves	mail hands gloves gauntlets
+3571640:GM3 Gloves	mail hands gloves gauntlets
+3582643:GM3 Gloves	cloth hands gloves gauntlets
+3597170:GM3 Gloves	mail hands gloves gauntlets
+3884556:GM3 Gloves	cosmetic hands gloves gauntlets
+3946771:GM3 Gloves	cloth hands gloves gauntlets
+3949987:GM3 Gloves	mail hands gloves gauntlets
+3950480:GM3 Gloves	cosmetic hands gloves gauntlets
+3950488:GM3 Gloves	cosmetic hands gloves gauntlets
+3994717:GM3 Gloves	leather hands gloves gauntlets
+4073847:GM3 Gloves	cloth hands gloves gauntlets
+4185388:GM3 Gloves	mail hands gloves gauntlets
+4291725:GM3 Gloves	leather hands gloves gauntlets
+5167092:GM3 Gloves	mail hands gloves gauntlets
+5178361:GM3 Gloves	leather hands gloves gauntlets
+5648231:GM3 Gloves	mail hands gloves gauntlets
+1726334:GM3 Helm	mail head helm helmet
+1733697:GM3 Helm	leather head helm helmet
+1941312:GM3 Helm	leather head helm helmet
+1959501:GM3 Helm	mail head helm helmet
+2902643:GM3 Helm	leather head helm helmet
+2978246:GM3 Helm	leather head helm helmet
+3036536:GM3 Helm	mail head helm helmet
+3235306:GM3 Helm	leather head helm helmet
+3450158:GM3 Helm	leather head helm helmet
+3564697:GM3 Helm	leather head helm helmet
+3565990:GM3 Helm	mail head helm helmet
+3571641:GM3 Helm	mail head helm helmet
+3597171:GM3 Helm	mail head helm helmet
+4185389:GM3 Helm	mail head helm helmet
+4291726:GM3 Helm	leather head helm helmet
+4663970:GM3 Helm	mail head helm helmet
+5167093:GM3 Helm	mail head helm helmet
+5178362:GM3 Helm	leather head helm helmet
+5648232:GM3 Helm	mail head helm helmet
+1698807:GM3 Hood	cloth head helm helmet
+2973329:GM3 Hood	cloth head helm helmet
+3048008:GM3 Hood	cloth head helm helmet
+3384493:GM3 Hood	cloth head helm helmet
+3449582:GM3 Hood	cloth head helm helmet
+3582644:GM3 Hood	cloth head helm helmet
+3884566:GM3 Hood	cosmetic head helm helmet
+3950481:GM3 Hood	cosmetic head helm helmet
+3950489:GM3 Hood	cosmetic head helm helmet
+4073848:GM3 Hood	cloth head helm helmet
+7291736:GM3 Hood	cloth head helm helmet
+1698808:GM3 Leggings	cloth legs pants
+1981728:GM3 Leggings	cloth legs pants
+2973330:GM3 Leggings	cloth legs pants
+3048009:GM3 Leggings	cloth legs pants
+3384495:GM3 Leggings	cloth legs pants
+3449583:GM3 Leggings	cloth legs pants
+3582645:GM3 Leggings	cloth legs pants
+3884567:GM3 Leggings	cosmetic legs pants
+3946772:GM3 Leggings	cloth legs pants
+3950482:GM3 Leggings	cosmetic legs pants
+3950490:GM3 Leggings	cosmetic legs pants
+4073849:GM3 Leggings	cloth legs pants
+1698809:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+1981729:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+2973331:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+3048010:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+3384498:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+3449585:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+3582646:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+3884572:GM3 Mantle	cosmetic shoulder shoulders spaulders pauldrons
+3950491:GM3 Mantle	cosmetic shoulder shoulders spaulders pauldrons
+4073850:GM3 Mantle	cloth shoulder shoulders spaulders pauldrons
+1727710:GM3 Plate Chestplate	plate chest
+1780202:GM3 Plate Chestplate	plate chest
+2917475:GM3 Plate Chestplate	plate chest
+2966767:GM3 Plate Chestplate	plate chest
+3079685:GM3 Plate Chestplate	plate chest
+3174696:GM3 Plate Chestplate	plate chest
+3575676:GM3 Plate Chestplate	plate chest
+3998572:GM3 Plate Chestplate	plate chest
+4079321:GM3 Plate Chestplate	plate chest
+5648225:GM3 Plate Chestplate	plate chest
+1727711:GM3 Plate Gauntlets	plate hands gloves gauntlets
+1780203:GM3 Plate Gauntlets	plate hands gloves gauntlets
+2917476:GM3 Plate Gauntlets	plate hands gloves gauntlets
+2966768:GM3 Plate Gauntlets	plate hands gloves gauntlets
+3079686:GM3 Plate Gauntlets	plate hands gloves gauntlets
+3174697:GM3 Plate Gauntlets	plate hands gloves gauntlets
+3575677:GM3 Plate Gauntlets	plate hands gloves gauntlets
+3998573:GM3 Plate Gauntlets	plate hands gloves gauntlets
+4079322:GM3 Plate Gauntlets	plate hands gloves gauntlets
+5648222:GM3 Plate Gauntlets	plate hands gloves gauntlets
+1727707:GM3 Plate Girdle	plate waist belt
+1780198:GM3 Plate Girdle	plate waist belt
+2917471:GM3 Plate Girdle	plate waist belt
+2966765:GM3 Plate Girdle	plate waist belt
+3079681:GM3 Plate Girdle	plate waist belt
+3174692:GM3 Plate Girdle	plate waist belt
+3575672:GM3 Plate Girdle	plate waist belt
+3998569:GM3 Plate Girdle	plate waist belt
+4079317:GM3 Plate Girdle	plate waist belt
+5648218:GM3 Plate Girdle	plate waist belt
+1727712:GM3 Plate Helm	plate head helm helmet
+1780204:GM3 Plate Helm	plate head helm helmet
+2917477:GM3 Plate Helm	plate head helm helmet
+2966769:GM3 Plate Helm	plate head helm helmet
+3079687:GM3 Plate Helm	plate head helm helmet
+3174698:GM3 Plate Helm	plate head helm helmet
+3575678:GM3 Plate Helm	plate head helm helmet
+4079323:GM3 Plate Helm	plate head helm helmet
+5648223:GM3 Plate Helm	plate head helm helmet
+1727713:GM3 Plate Legguards	plate legs pants
+1780205:GM3 Plate Legguards	plate legs pants
+2917478:GM3 Plate Legguards	plate legs pants
+2966770:GM3 Plate Legguards	plate legs pants
+3079688:GM3 Plate Legguards	plate legs pants
+3174699:GM3 Plate Legguards	plate legs pants
+3575679:GM3 Plate Legguards	plate legs pants
+3998574:GM3 Plate Legguards	plate legs pants
+4079324:GM3 Plate Legguards	plate legs pants
+5648224:GM3 Plate Legguards	plate legs pants
+1727714:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+1780206:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+2917479:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+2966771:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+3079689:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+3174700:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+3575680:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+4079325:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+5648226:GM3 Plate Shoulders	plate shoulder shoulders spaulders pauldrons
+1727708:GM3 Plate Warboots	plate feet boots
+1780199:GM3 Plate Warboots	plate feet boots
+2917472:GM3 Plate Warboots	plate feet boots
+2966766:GM3 Plate Warboots	plate feet boots
+3079682:GM3 Plate Warboots	plate feet boots
+3174693:GM3 Plate Warboots	plate feet boots
+3575673:GM3 Plate Warboots	plate feet boots
+3998570:GM3 Plate Warboots	plate feet boots
+4079318:GM3 Plate Warboots	plate feet boots
+5648219:GM3 Plate Warboots	plate feet boots
+1727709:GM3 Plate Wristwraps	plate wrist bracers
+1780200:GM3 Plate Wristwraps	plate wrist bracers
+2917473:GM3 Plate Wristwraps	plate wrist bracers
+2973479:GM3 Plate Wristwraps	plate wrist bracers
+3079683:GM3 Plate Wristwraps	plate wrist bracers
+3174694:GM3 Plate Wristwraps	plate wrist bracers
+3575674:GM3 Plate Wristwraps	plate wrist bracers
+3998571:GM3 Plate Wristwraps	plate wrist bracers
+4079319:GM3 Plate Wristwraps	plate wrist bracers
+5648220:GM3 Plate Wristwraps	plate wrist bracers
+1726336:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+1733699:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+1941314:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+1959503:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+2902645:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+2978248:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+3036539:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+3235309:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+3450160:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+3564701:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+3565996:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+3571643:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+3597174:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+4185391:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+4291728:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+5167095:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+5178365:GM3 Spaulders	leather shoulder shoulders spaulders pauldrons
+5222336:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+5648235:GM3 Spaulders	mail shoulder shoulders spaulders pauldrons
+1698802:GM3 Treads	cloth feet boots
+2032234:GM3 Treads	cloth feet boots
+2973324:GM3 Treads	cloth feet boots
+3048003:GM3 Treads	cloth feet boots
+3384484:GM3 Treads	cloth feet boots
+3449577:GM3 Treads	cloth feet boots
+3582639:GM3 Treads	cloth feet boots
+3884535:GM3 Treads	cosmetic feet boots
+3946768:GM3 Treads	cloth feet boots
+3950476:GM3 Treads	cosmetic feet boots
+3950484:GM3 Treads	cosmetic feet boots
+4073844:GM3 Treads	cloth feet boots
+1726332:GM3 Vest	mail chest
+1733695:GM3 Vest	leather chest mail
+1941310:GM3 Vest	leather chest
+1959499:GM3 Vest	mail chest
+2902641:GM3 Vest	leather chest
+2978244:GM3 Vest	leather chest
+3036538:GM3 Vest	mail chest robe
+3235304:GM3 Vest	leather chest robe
+3450156:GM3 Vest	leather chest
+3564693:GM3 Vest	leather chest
+3565986:GM3 Vest	mail chest
+3571639:GM3 Vest	mail chest
+3597173:GM3 Vest	mail chest robe
+3949986:GM3 Vest	mail chest robe
+3994716:GM3 Vest	leather chest
+4185387:GM3 Vest	mail chest
+4291724:GM3 Vest	leather chest
+5167091:GM3 Vest	mail chest
+5178364:GM3 Vest	leather chest
+5648234:GM3 Vest	mail chest
+1698803:GM3 Wristwraps	cloth wrist bracers
+1726331:GM3 Wristwraps	mail wrist bracers
+1733693:GM3 Wristwraps	leather wrist bracers
+1941309:GM3 Wristwraps	leather wrist bracers
+1959497:GM3 Wristwraps	mail wrist bracers
+1981725:GM3 Wristwraps	cloth wrist bracers
+2902639:GM3 Wristwraps	leather wrist bracers
+2973325:GM3 Wristwraps	cloth wrist bracers
+2978243:GM3 Wristwraps	leather wrist bracers
+3036532:GM3 Wristwraps	mail wrist bracers
+3048004:GM3 Wristwraps	cloth wrist bracers
+3235302:GM3 Wristwraps	leather wrist bracers
+3384486:GM3 Wristwraps	cloth wrist bracers
+3449578:GM3 Wristwraps	cloth wrist bracers
+3450154:GM3 Wristwraps	leather wrist bracers
+3564689:GM3 Wristwraps	leather wrist bracers
+3565982:GM3 Wristwraps	mail wrist bracers
+3571637:GM3 Wristwraps	mail wrist bracers
+3582640:GM3 Wristwraps	cloth wrist bracers
+3597167:GM3 Wristwraps	mail wrist bracers
+3884541:GM3 Wristwraps	cosmetic wrist bracers
+3946769:GM3 Wristwraps	cloth wrist bracers
+3949985:GM3 Wristwraps	mail wrist bracers
+3950477:GM3 Wristwraps	cosmetic wrist bracers
+3950485:GM3 Wristwraps	cosmetic wrist bracers
+3994713:GM3 Wristwraps	leather wrist bracers
+4073845:GM3 Wristwraps	cloth wrist bracers
+4185385:GM3 Wristwraps	mail wrist bracers
+4291722:GM3 Wristwraps	leather wrist bracers
+5167089:GM3 Wristwraps	mail wrist bracers
+5178359:GM3 Wristwraps	leather wrist bracers
+5222330:GM3 Wristwraps	mail wrist bracers
+5648229:GM3 Wristwraps	mail wrist bracers
 135045:Gnarlbark Shoulders	plate shoulder shoulders spaulders pauldrons
 135139:Gnarled Ash Staff	staff 2h weapon
 2357748:Gnarled Bough Gauntlets	mail hands gloves gauntlets
@@ -33774,6 +34246,11 @@ D[#D + 1] = [==[
 132950:Greenleaf Handwraps	cloth hands gloves gauntlets
 132512:Greenpaw Belt	plate waist belt
 132742:Greenroot Mail	mail chest
+5502805:Greenseer's Bow-quet	bow ranged weapon
+5502801:Greenseer's Poppy Spire	staff 2h weapon
+5502802:Greenseer's Rose Spear	polearm 2h weapon
+5502804:Greenseer's Thorn Spike	dagger weapon
+5502806:Greenseer's Tulip Edge	axe 1h weapon
 133023:Greensight Gogs	leather head helm helmet
 534453:Greenskin's Waterlogged Wristcuffs	leather wrist bracers
 648014:Greenstone Boots	plate feet boots
@@ -34467,7 +34944,7 @@ D[#D + 1] = [==[
 132504:Grunt's Belt	mail waist belt
 948859:Grunt's Boot Knife	dagger weapon
 132608:Grunt's Bracers	mail wrist bracers
-3736878:Grunt's Buckler	shield offhand
+3736879:Grunt's Buckler	shield offhand
 133766:Grunt's Cape	cloth back cloak cape
 132492:Grunt's Chain Belt	mail waist belt
 132535:Grunt's Chain Boots	mail feet boots
@@ -37946,6 +38423,7 @@ D[#D + 1] = [==[
 3949987:Hunter's Gloves	mail hands gloves gauntlets
 135610:Hunter's Muzzle Loader	gun ranged weapon
 3949988:Hunter's Pants	mail legs pants
+135515:Hunter's Primal Bow	bow ranged weapon
 135641:Hunter's Scout	thrown weapon
 3949986:Hunter's Vest	mail chest
 132510:Hunting Belt	leather waist belt
@@ -38724,6 +39202,7 @@ D[#D + 1] = [==[
 7439627:Inescapable Reach	polearm 2h weapon
 4734634:Inevitable Claymore	sword 2h weapon
 133495:Inevitable Defeat	mace 2h weapon
+133495:Inevitable Doom	mace 2h weapon
 132606:Inexorable Armguards	plate wrist bracers
 135720:Inexorable Blade	sword 1h weapon
 132752:Inexorable Breastplate	plate chest
@@ -39528,7 +40007,9 @@ D[#D + 1] = [==[
 458004:Jade Green Spaulders	mail shoulder shoulders spaulders pauldrons
 590796:Jade Guardian's Armbands	mail wrist bracers
 647762:Jade Guardian's Belt	mail waist belt
-647764:Jade Guardian's Boots	mail feet boots
+647764:Jade Guardian's Boots	mail feet boots]==]
+
+D[#D + 1] = [==[
 647766:Jade Guardian's Bracers	mail wrist bracers
 590797:Jade Guardian's Breastplate	mail chest
 590794:Jade Guardian's Chain	mail waist belt
@@ -40007,9 +40488,7 @@ D[#D + 1] = [==[
 134695:Judicator's Legguards	plate legs pants
 3447986:Judicious Aspirant's Gauntlets	plate hands gloves gauntlets
 3447986:Judicious Aspirant's Gloves	plate hands gloves gauntlets
-3447987:Judicious Aspirant's Helm	plate head helm helmet]==]
-
-D[#D + 1] = [==[
+3447987:Judicious Aspirant's Helm	plate head helm helmet
 3447988:Judicious Aspirant's Legguards	plate legs pants
 3447982:Judicious Aspirant's Warboots	plate feet boots
 3447983:Judicious Aspirant's Wristwraps	plate wrist bracers
@@ -40049,6 +40528,8 @@ D[#D + 1] = [==[
 132964:Junglefury Gauntlets	mail hands gloves gauntlets
 134658:Junglefury Leggings	mail legs pants
 132949:Junglepicker Gloves	cloth hands gloves gauntlets
+8526319:Junglestalker's Primal Blade	sword 2h weapon
+8526331:Junglestalker's Skull Crusher	mace 2h weapon
 132562:Junglestrider Sandals	cloth feet boots
 132546:Junglewalker Boots	plate feet boots
 132579:Junglewalker Sandals	cloth feet boots
@@ -43482,6 +43963,7 @@ D[#D + 1] = [==[
 1306345:Lost Gladiator's Azure Shroud	cloth back cloak cape
 1306345:Lost Gladiator's Crimson Shawl	cloth back cloak cape
 1306345:Lost Gladiator's Crimson Shroud	cloth back cloak cape
+3736979:Lost Greenseer's Reedstick	staff 2h weapon
 1117702:Lost Helm of Might	plate head helm helmet
 646760:Lost Heritage Bracers	mail wrist bracers
 4182955:Lost Hero's Waist Wrap	cloth waist belt
@@ -43505,6 +43987,7 @@ D[#D + 1] = [==[
 307883:Lost Pavise of the Blue Flight	shield offhand
 5205792:Lost Plunder Key	staff 2h weapon offhand held polearm mace 1h
 343665:Lost Reliquary Chestguard	plate chest
+3736977:Lost Ritualist's Curved Edge	sword 1h weapon
 5167088:Lost Scholar's Belted Treads	cloth feet boots
 5167095:Lost Scholar's Temporal Shoulderdials	cloth shoulder shoulders spaulders pauldrons
 5167093:Lost Scholar's Timely Hat	cloth head helm helmet
@@ -43522,6 +44005,9 @@ D[#D + 1] = [==[
 5832946:Lost Watcher's Remains	mail waist belt
 3734531:Lost Winged Ritual Kris	dagger weapon
 327843:Lost Winter's Hunger	sword 2h weapon
+3736887:Lost Witch's Bloodletter	dagger weapon
+3736978:Lost Wood-Witch's Focus	offhand held
+3736877:Lost Woodsman's Axe	axe 2h weapon
 4907434:Loszkeleth's Blighted Skullhelm	mail head helm helmet
 132493:Lothalar Woodwalker Belt	leather waist belt
 132614:Lothalar Woodwalker Bracers	leather wrist bracers
@@ -43846,8 +44332,12 @@ D[#D + 1] = [==[
 5665273:Machine-Warden's Tabard	tabard
 5395685:Machinist's Searing Handguards	plate hands gloves gauntlets
 1941308:Machinist's Treasured Treads	leather feet boots
+6323246:Mad Faire Fool's Blade	dagger weapon
+6358878:Mad Faire Fool's Cleaver	axe 1h weapon
+6382560:Mad Faire's Fool's Die	offhand held
 1941307:Mad King's Sporran	leather waist belt
 5948202:Mad Queen's Mandate	trinket
+6369206:Mad Raven-Witch Mask	cosmetic head helm helmet
 132590:Mad Thief's Boots	leather feet boots
 1733923:Mad-Butcher's Mace	mace 1h weapon
 1733923:Mad-Butcher's Mallet	mace 1h weapon
@@ -44457,6 +44947,8 @@ D[#D + 1] = [==[
 1560906:Man'ari Pyromancer Cuffs	cloth wrist bracers
 1306772:Man'ari Skullbuckled Cinch	cloth waist belt
 132511:Man'kin'do's Belt	mail waist belt
+331053:Man-at-arms' Shield	shield offhand
+7224861:Man-at-arms' Sword	sword 1h weapon
 135467:Mana Channeling Wand	wand weapon
 135139:Mana Gathering Staff	staff 2h weapon
 132500:Mana Igniting Cord	cloth waist belt
@@ -45279,6 +45771,7 @@ D[#D + 1] = [==[
 331438:Massive Firearm of Death	gun ranged weapon
 135423:Massive Iron Axe	axe 2h weapon
 135489:Massive Longbow	bow ranged weapon
+8526319:Massive Primal Blade	sword 2h weapon
 135513:Massive Recurved Bow	bow ranged weapon
 971435:Massive Rockworm Fang	sword 2h weapon
 132745:Massive Skeletal Ribcage	plate chest
@@ -45948,6 +46441,9 @@ D[#D + 1] = [==[
 132408:Midnight Axe	axe 2h weapon
 7751469:Midnight Badland Brigands Boots	cosmetic feet boots
 7751469:Midnight Badland Brigands Treads	cosmetic feet boots
+6366662:Midnight Butterfly Belt	cosmetic waist belt
+6366663:Midnight Butterfly Helm	cosmetic head helm helmet
+6366664:Midnight Butterfly Pauldrons	cosmetic shoulder shoulders spaulders pauldrons
 132737:Midnight Chestguard	leather chest
 7477509:Midnight Dunecloth Belt	cosmetic waist belt
 7477508:Midnight Dunecloth Skirt	cosmetic legs pants
@@ -48697,8 +49193,12 @@ D[#D + 1] = [==[
 3536070:Noble's Birthstone Pendant	neck necklace
 356214:Noble's Fancy Boots	cosmetic feet boots
 5898966:Noble's Forgegrounds Worksack	cloth back cloak cape
+5350770:Noble's Gold-Shades Cap	cosmetic head helm helmet
 133146:Noble's Monocle	cosmetic head helm helmet
+5350770:Noble's Peering Cap	cosmetic head helm helmet
+5350770:Noble's Reading Hat	cosmetic head helm helmet
 132679:Noble's Robe	cloth chest robe
+5350770:Noble's Ruby-Shades Cap	cosmetic head helm helmet
 629693:Noble's Signet Ring	finger ring
 7210323:Noble's Winter Belt	cosmetic waist belt
 7210324:Noble's Winter Boots	cosmetic feet boots
@@ -49164,7 +49664,7 @@ D[#D + 1] = [==[
 3737009:NPE Weapon Bow	bow ranged weapon
 3736887:NPE Weapon Dagger AGI	dagger weapon
 3736888:NPE Weapon Dagger AGI 2	dagger weapon
-3736878:NPE Weapon Shield	shield offhand
+3736879:NPE Weapon Shield	shield offhand
 3736878:NPE Weapon Shield 2	shield offhand
 3736978:NPE Weapon Staff AGI	staff 2h weapon
 3736979:NPE Weapon Staff INT	staff 2h weapon
@@ -50410,6 +50910,30 @@ D[#D + 1] = [==[
 132535:Outfitter Boots	plate feet boots
 132939:Outfitter Gloves	cloth hands gloves gauntlets
 132952:Outfitter Gloves	leather hands gloves gauntlets
+4279079:Outfitter's Autumn Shirt	cosmetic shirt
+469741:Outfitter's Autumn Singlet	cosmetic chest
+5149289:Outfitter's Autumn Tunic	cosmetic chest
+457819:Outfitter's Autumn Undervest	cosmetic shirt
+4279079:Outfitter's Blush Shirt	cosmetic shirt
+469741:Outfitter's Blush Singlet	cosmetic chest
+5149289:Outfitter's Blush Tunic	cosmetic chest
+457819:Outfitter's Blush Undervest	cosmetic shirt
+4279079:Outfitter's Formal Shirt	cosmetic shirt
+469741:Outfitter's Formal Singlet	cosmetic chest
+5149289:Outfitter's Formal Tunic	cosmetic chest
+457819:Outfitter's Formal Undervest	cosmetic shirt
+4279079:Outfitter's Maroon Shirt	cosmetic shirt
+469741:Outfitter's Maroon Singlet	cosmetic chest
+5149289:Outfitter's Maroon Tunic	cosmetic chest
+457819:Outfitter's Maroon Undervest	cosmetic shirt
+4279079:Outfitter's Navy Shirt	cosmetic shirt
+469741:Outfitter's Navy Singlet	cosmetic chest
+5149289:Outfitter's Navy Tunic	cosmetic chest
+457819:Outfitter's Navy Undervest	cosmetic shirt
+4279079:Outfitter's Oaken Shirt	cosmetic shirt
+469741:Outfitter's Oaken Singlet	cosmetic chest
+5149289:Outfitter's Oaken Tunic	cosmetic chest
+457819:Outfitter's Oaken Undervest	cosmetic shirt
 457757:Outhouse Boots	mail feet boots
 134951:Outland Shield	shield offhand
 132552:Outland Striders	mail feet boots
@@ -51474,7 +51998,10 @@ D[#D + 1] = [==[
 132767:Phalanx Headguard	mail head helm helmet
 134584:Phalanx Leggings	mail legs pants
 134953:Phalanx Shield	shield offhand
+134977:Phalanx Shield	shield offhand
+5566787:Phalanx Shield	shield offhand
 135057:Phalanx Spaulders	mail shoulder shoulders spaulders pauldrons
+5404238:Phalanx Spear	weapon
 3552682:Phantasma-Forged Striders	cloth feet boots
 133772:Phantasmal Cloak	cloth back cloak cape
 1091088:Phantasmal Cummerbund	cloth waist belt
@@ -53106,6 +53633,7 @@ D[#D + 1] = [==[
 1026783:Primal Combatant's Warboots of Cruelty	plate feet boots
 1026783:Primal Combatant's Warboots of Prowess	plate feet boots
 1892753:Primal Dinomancer's Belt	leather waist belt
+5246684:Primal Executioner	polearm 2h weapon
 426495:Primal Force Girdle	leather waist belt
 1357447:Primal Gauntlets of Rage	plate hands gloves gauntlets
 1030294:Primal Gladiator's Amice of Prowess	cloth shoulder shoulders spaulders pauldrons
@@ -53454,6 +53982,7 @@ D[#D + 1] = [==[
 7371095:Primal Sentry's Trophies	mail shoulder shoulders spaulders pauldrons
 7371089:Primal Sentry's Wound Stanchers	mail wrist bracers
 135011:Primal Shirt	mail chest
+8526331:Primal Skull Basher	mace 2h weapon
 7384538:Primal Spark Pauldrons	mail shoulder shoulders spaulders pauldrons
 132611:Primal Surge Bracers	mail wrist bracers
 132719:Primal Wraps	leather chest
@@ -54038,6 +54567,7 @@ D[#D + 1] = [==[
 135039:Prospector's Pads	leather shoulder shoulders spaulders pauldrons
 132515:Prospector's Sash	leather waist belt
 134582:Prospector's Woolies	leather legs pants
+4061453:Protagonist's Shield	shield offhand
 2958712:Protecting Bit Band	finger ring
 801008:Protection of the Emperor	shield offhand
 237452:Protective Barricade of the Light	shield offhand
@@ -54138,12 +54668,18 @@ D[#D + 1] = [==[
 6123441:Prowler's Icy Cowl	cosmetic head helm helmet
 6123442:Prowler's Icy Mask	cosmetic head helm helmet
 6123440:Prowler's Icy Shoulder Cape	cosmetic shoulder shoulders spaulders pauldrons
+6123441:Prowler's Lively Cowl	cosmetic head helm helmet
+6123442:Prowler's Lively Mask	cosmetic head helm helmet
+6123440:Prowler's Lively Shoulder Cape	cosmetic shoulder shoulders spaulders pauldrons
 6123441:Prowler's Midnight Cowl	cosmetic head helm helmet
 6123442:Prowler's Midnight Mask	cosmetic head helm helmet
 6123440:Prowler's Midnight Shoulder Cape	cosmetic shoulder shoulders spaulders pauldrons
 6123441:Prowler's Pink Cowl	cosmetic head helm helmet
 6123442:Prowler's Pink Mask	cosmetic head helm helmet
 6123440:Prowler's Pink Shoulder Cape	cosmetic shoulder shoulders spaulders pauldrons
+6123441:Prowler's Plum Cowl	cosmetic head helm helmet
+6123442:Prowler's Plum Mask	cosmetic head helm helmet
+6123440:Prowler's Plum Shoulder Cape	cosmetic shoulder shoulders spaulders pauldrons
 6123441:Prowler's Rosy Cowl	cosmetic head helm helmet
 6123442:Prowler's Rosy Mask	cosmetic head helm helmet
 6123440:Prowler's Rosy Shoulder Cape	cosmetic shoulder shoulders spaulders pauldrons
@@ -54259,6 +54795,7 @@ D[#D + 1] = [==[
 1336647:Purifier's Leggings	cloth legs pants
 1336648:Purifier's Mantle	cloth shoulder shoulders spaulders pauldrons
 134668:Purifier's Pantaloons	plate legs pants
+5545078:Purifier's Rod	staff 2h weapon
 1044829:Purifier's Silken Cape	cloth back cloak cape
 422808:Purifying Spaulders	mail shoulder shoulders spaulders pauldrons
 135473:Purifying Torch	wand weapon
@@ -54964,6 +55501,7 @@ D[#D + 1] = [==[
 364327:Rattling Gloves	leather hands gloves gauntlets
 609749:Rattling Gloves	leather hands gloves gauntlets
 1989242:Rattling Jar of Eyes	offhand held
+849285:Rattling Snake Skull Scepter	wand weapon
 132493:Ratty Old Belt	leather waist belt
 7433339:Rav'ik's Spare Hunting Spear	polearm 2h weapon
 5758037:Ravaged Lamplighter's Manacles	plate wrist bracers
@@ -55599,9 +56137,12 @@ D[#D + 1] = [==[
 7979957:Red Witch Mask	cosmetic head helm helmet
 132543:Red Woolen Boots	cloth feet boots
 135029:Red Workman's Shirt	shirt
+8519358:Red-and-Greench Sweatpants	cosmetic legs pants
+8519357:Red-and-Greench Sweatshirt	cosmetic chest
 132386:Red-Hot Coal
 134948:Redbeard Crest	shield offhand
 426495:Redblood Belt	leather waist belt
+6354500:Redcap's Garden Trowel	axe 2h weapon
 930038:Redclaw's Gutripper	fist weapon
 135148:Redearth Staff	staff 2h weapon
 3950486:Redeemed Inquisitor's Drape	cosmetic back cloak cape
@@ -57241,6 +57782,7 @@ D[#D + 1] = [==[
 132613:Righteous Bracers	leather wrist bracers
 133758:Righteous Cloak	cloth back cloak cape
 1379216:Righteous Dawnlight Medallion	neck necklace
+5547326:Righteous Flail	mace 1h weapon
 132960:Righteous Gauntlets	plate hands gloves gauntlets
 132946:Righteous Gloves	leather hands gloves gauntlets
 134692:Righteous Greaves	plate legs pants
@@ -57263,6 +57805,7 @@ D[#D + 1] = [==[
 134591:Righteous Leggings	leather legs pants
 3528294:Righteous Might
 5762010:Righteous Path Treads	leather feet boots
+4267125:Righteous Shield	shield offhand
 135044:Righteous Spaulders	leather shoulder shoulders spaulders pauldrons
 132505:Righteous Waistguard	leather waist belt
 638660:Rigid Axe	axe 1h weapon
@@ -59466,7 +60009,9 @@ D[#D + 1] = [==[
 4876755:Sandals of Ancient Fury	cloth feet boots
 795959:Sandals of Arcane Fury	cloth feet boots
 961485:Sandals of Arcane Mystery	cloth feet boots
-1601096:Sandals of Blind Absolution	cloth feet boots
+1601096:Sandals of Blind Absolution	cloth feet boots]==]
+
+D[#D + 1] = [==[
 132571:Sandals of Broken Dreams	cloth feet boots
 132563:Sandals of Chaos Resolution	cloth feet boots
 341559:Sandals of Consecration	cloth feet boots
@@ -60009,9 +60554,7 @@ D[#D + 1] = [==[
 134675:Savage Gladiator's Mail Leggings	mail legs pants
 237462:Savage Gladiator's Mail Spaulders	mail shoulder shoulders spaulders pauldrons
 132987:Savage Gladiator's Mooncloth Gloves	cloth hands gloves gauntlets
-237037:Savage Gladiator's Mooncloth Hood	cloth head helm helmet]==]
-
-D[#D + 1] = [==[
+237037:Savage Gladiator's Mooncloth Hood	cloth head helm helmet
 134622:Savage Gladiator's Mooncloth Leggings	cloth legs pants
 237458:Savage Gladiator's Mooncloth Mantle	cloth shoulder shoulders spaulders pauldrons
 132704:Savage Gladiator's Mooncloth Robe	cloth chest robe
@@ -60333,7 +60876,7 @@ D[#D + 1] = [==[
 132602:Scarlet Wristguards	mail wrist bracers plate
 4249825:Scarlet Zealot's Cassock	cosmetic chest robe
 4249824:Scarlet Zealot's Cloak	cloth back cloak cape
-3736878:Scarlet Zealot's Heater Shield	shield offhand
+3736879:Scarlet Zealot's Heater Shield	shield offhand
 5210047:Scarlet Zealot's Heater Shield	shield offhand
 457924:Scarlet Zealot's Helm	mail head helm helmet
 443351:Scarred Battleboar Breastplate	mail chest
@@ -60858,6 +61401,10 @@ D[#D + 1] = [==[
 1253664:Seaborne Vest	leather chest
 1253661:Seaborne Waistband	leather waist belt
 1253663:Seaborne Wraps	leather wrist bracers
+1733695:Seabound Smuggler's Coat	cosmetic chest
+1698808:Seabound Smuggler's Kilt	cosmetic legs pants
+6892594:Seabound Smuggler's Longcoat	cosmetic chest robe
+1698808:Seabound Smuggler's Pants	cosmetic legs pants
 1821503:Seabreeze	staff 2h weapon
 132686:Seabreeze Hauberk	mail chest
 136213:Seacursed Mist
@@ -63164,23 +63711,10 @@ D[#D + 1] = [==[
 995671:Sickened Scale Helm	mail head helm helmet
 995672:Sickened Scale Legguards	mail legs pants
 995674:Sickened Scale Spaulders	mail shoulder shoulders spaulders pauldrons
-6795733:Sickening Forsaken Cauldron	cosmetic back cloak cape
 7636586:Sickening Signet of Atroxus	finger ring
 132397:Sickle Axe	axe 1h weapon
 5189457:Sickle of the White Stag	dagger weapon
 132406:Sickle of Unyielding Strength	axe 1h weapon
-6878507:Sickly Banshee Boots	cosmetic feet boots
-6878534:Sickly Banshee Cinch	cosmetic waist belt
-6878533:Sickly Epaulets of the Banshee	cosmetic shoulder shoulders spaulders pauldrons
-6840929:Sickly Forsaken Blade	sword 1h weapon
-6842075:Sickly Forsaken Great Blade	sword 2h weapon
-6736717:Sickly Forsaken Longbow	bow ranged weapon
-6733760:Sickly Forsaken Mace	mace 1h weapon
-6736716:Sickly Forsaken Quiver	cloth back cloak cape
-6792410:Sickly Forsaken Wand	wand weapon
-6758269:Sickly Forsaken Warglaives	warglaive weapon
-6878531:Sickly Leggings of the Banshee	cosmetic legs pants
-6878516:Sickly Shroud of the Banshee	cosmetic back cloak cape
 135613:Sidegunner Shottie	gun ranged weapon
 132959:Sidestepping Handguards	leather hands gloves gauntlets
 1029020:Siege Bomber's Band	finger ring
@@ -64840,12 +65374,14 @@ D[#D + 1] = [==[
 134639:Slaver's Leggings	leather legs pants
 132638:Slaver's Plate	plate chest
 135372:Slayer of the Lifeless	sword 1h weapon
+4663970:Slayer's Ashen Cap	cosmetic head helm helmet
 132400:Slayer's Axe	axe 2h weapon
 135424:Slayer's Battle Axe	axe 2h weapon
 132515:Slayer's Belt	leather waist belt
 132559:Slayer's Boots	leather feet boots
 132608:Slayer's Bracers	leather wrist bracers
 133760:Slayer's Cape	cloth back cloak cape
+4928768:Slayer's Carbine	gun ranged weapon
 132731:Slayer's Chestguard	leather chest
 132610:Slayer's Cuffs	mail wrist bracers
 132938:Slayer's Gloves	mail hands gloves gauntlets
@@ -64861,6 +65397,7 @@ D[#D + 1] = [==[
 133082:Slayer's Helm	leather head helm helmet
 134691:Slayer's Leggings	plate legs pants
 134652:Slayer's Legguards	leather legs pants
+4928768:Slayer's Monster Blaster	gun ranged weapon
 134583:Slayer's Pants	mail legs pants
 132502:Slayer's Sash	mail waist belt
 134961:Slayer's Shield	shield offhand
@@ -64878,6 +65415,7 @@ D[#D + 1] = [==[
 132535:Slayer's Slippers	mail feet boots
 132629:Slayer's Surcoat	mail chest
 1241724:Slayer's Tabard	tabard
+4663970:Slayer's Top Hat	head helm helmet
 132503:Slayer's Waistguard	plate waist belt
 132715:Sleek Feathered Tunic	leather chest
 516313:Sleek Flamewrath Cloak	cloth back cloak cape
@@ -67869,6 +68407,14 @@ D[#D + 1] = [==[
 135615:Stocky Shotgun	gun ranged weapon
 3575672:Stoic Guardsman's Belt	plate waist belt
 1091989:Stoic Netherfel Legplates	plate legs pants
+4298091:Stoic Watchman's Belt	cosmetic waist belt
+4298092:Stoic Watchman's Boots	cosmetic feet boots
+4298093:Stoic Watchman's Cuirass	cosmetic chest
+4298094:Stoic Watchman's Gauntlets	cosmetic hands gloves gauntlets
+4298095:Stoic Watchman's Helm	cosmetic head helm helmet
+4298097:Stoic Watchman's Spaulders	cosmetic shoulder shoulders spaulders pauldrons
+4298096:Stoic Watchman's Trousers	cosmetic legs pants
+4298093:Stoic Watchman's Underarmor	cosmetic shirt
 1338453:Stole of Malefic Repose	cloth back cloak cape
 4326057:Stole of the Iron Phantom	cloth back cloak cape
 7001278:Stole of the Reshii	cosmetic back cloak cape
@@ -68656,7 +69202,7 @@ D[#D + 1] = [==[
 134194:Stratholme Lily	offhand held
 135045:Stratholme Militia Shoulderguard	mail shoulder shoulders spaulders pauldrons
 422795:Stratosphere Belt	cloth waist belt
-537766:Straw Hat	cosmetic head helm helmet cloth plate leather mail
+537766:Straw Hat	cosmetic head helm helmet cloth leather mail plate
 134656:Straw-Lined Leggings	mail legs pants
 6893245:Strawhat of Frosted Currents	cosmetic head helm helmet
 132549:Streamlined Stompers	mail feet boots
@@ -71171,6 +71717,7 @@ D[#D + 1] = [==[
 135401:The Sunbreaker	sword 1h weapon
 1113071:The Taskmaster's Wristwraps	cloth wrist bracers
 5518473:The Tavern's Tabard	cosmetic tabard
+135511:The Temple's Dark Bow	bow ranged weapon
 133046:The Thumper	mace 1h weapon
 135315:The Thunderwood Poker	dagger weapon
 898454:The Topless Tower	plate head helm helmet
@@ -73091,6 +73638,7 @@ D[#D + 1] = [==[
 135011:Trapper's Shirt	shirt
 135018:Trapper's Shirt	shirt
 4276372:Trapper's Shot Pouch	cloth back cloak cape
+4237703:Trapper's Tan Slippers	cosmetic feet boots
 135018:Trapper's Vest	mail chest
 422806:Trapspring Leggings	mail legs pants
 1780201:Trashmaster's Mantle	cloth back cloak cape
@@ -73099,13 +73647,56 @@ D[#D + 1] = [==[
 132501:Traveler's Belt	leather waist belt
 132535:Traveler's Boots	leather feet boots
 132602:Traveler's Bracers	leather wrist bracers
+323415:Traveler's Charcoal Jacket	cosmetic chest
+3045111:Traveler's Charcoal Tophat	cosmetic head helm helmet
+323407:Traveler's Charcoal Treads	cosmetic feet boots
+323425:Traveler's Charcoal Trousers	cosmetic legs pants
+5762013:Traveler's Chest	cloth chest
 133770:Traveler's Cloak	cloth back cloak cape
+1911959:Traveler's Cloak	cloth back cloak cape
+5762009:Traveler's Cord	cloth waist belt
+6123442:Traveler's Dusk Blood Mask	cosmetic head helm helmet
+6123441:Traveler's Dusk Cowl	cosmetic head helm helmet
+6123442:Traveler's Dusk Dream Mask	cosmetic head helm helmet
+6123440:Traveler's Dusk Mantle	cosmetic shoulder shoulders spaulders pauldrons
+6123441:Traveler's Forest Cowl	cosmetic head helm helmet
+6123442:Traveler's Forest Ember Mask	cosmetic head helm helmet
+6123442:Traveler's Forest Haunt Mask	cosmetic head helm helmet
+6123440:Traveler's Forest Mantle	cosmetic shoulder shoulders spaulders pauldrons
 132949:Traveler's Gloves	leather hands gloves gauntlets
+5762014:Traveler's Gloves	cloth hands gloves gauntlets
 133076:Traveler's Helm	leather head helm helmet
+236448:Traveler's Helm	leather head helm helmet
+6123441:Traveler's Ivory Cowl	cosmetic head helm helmet
+6123442:Traveler's Ivory Ember Mask	cosmetic head helm helmet
+6123442:Traveler's Ivory Haunt Mask	cosmetic head helm helmet
+6123440:Traveler's Ivory Mantle	cosmetic shoulder shoulders spaulders pauldrons
 132720:Traveler's Jerkin	leather chest
 134586:Traveler's Leggings	leather legs pants
+5762016:Traveler's Leggings	cloth legs pants
+6123441:Traveler's Oaken Cowl	cosmetic head helm helmet
+6123442:Traveler's Oaken Ember Mask	cosmetic head helm helmet
+6123442:Traveler's Oaken Haunt Mask	cosmetic head helm helmet
+6123440:Traveler's Oaken Mantle	cosmetic shoulder shoulders spaulders pauldrons
+6123442:Traveler's Sanguine Blood Mask	cosmetic head helm helmet
+6123441:Traveler's Sanguine Cowl	cosmetic head helm helmet
+6123442:Traveler's Sanguine Ember Mask	cosmetic head helm helmet
+6123440:Traveler's Sanguine Mantle	cosmetic shoulder shoulders spaulders pauldrons
+6123441:Traveler's Shadow Cowl	cosmetic head helm helmet
+6123442:Traveler's Shadow Ember Mask	cosmetic head helm helmet
+6123442:Traveler's Shadow Haunt Mask	cosmetic head helm helmet
+6123440:Traveler's Shadow Mantle	cosmetic shoulder shoulders spaulders pauldrons
+135022:Traveler's Shirt	cloth shirt
 135054:Traveler's Spaulders	leather shoulder shoulders spaulders pauldrons
+2480892:Traveler's Spaulders	leather shoulder shoulders spaulders pauldrons
+2737713:Traveler's Tabard	cloth tabard
 4734381:Traveler's Timesplitter	gun ranged weapon
+5762010:Traveler's Treads	cloth feet boots
+323415:Traveler's Velvet Jacket	cosmetic chest
+3045111:Traveler's Velvet Tophat	cosmetic head helm helmet
+323407:Traveler's Velvet Treads	cosmetic feet boots
+323425:Traveler's Velvet Trousers	cosmetic legs pants
+5762011:Traveler's Wristwraps	cloth wrist bracers
 973896:Traveling Helm	mail head helm helmet
 973928:Traveling Leggings	mail legs pants
 7266384:Traveling Merchant's Mantle	cloth shoulder shoulders spaulders pauldrons
@@ -74703,6 +75294,7 @@ D[#D + 1] = [==[
 132743:Undiminished Battleplate	plate chest
 135022:Undisputed Champion's Shirt	shirt
 7636701:Undreamt God's Oozing Vestige	trinket
+535282:Undulating Spine	sword 1h weapon
 3752753:Undulating Sporecloak	cloth back cloak cape
 969320:Undying Belt	mail waist belt
 969318:Undying Boots	mail feet boots
@@ -75659,8 +76251,8 @@ D[#D + 1] = [==[
 7865322:Veilshroud Grips	leather hands gloves gauntlets
 7871830:Veilshroud Vambraces	mail hands gloves gauntlets
 7874490:Veilshroud Wraps	cloth hands gloves gauntlets
-7875759:Veilweaver Trousers	cloth legs pants
 7874492:Veilweaver's Shadowgown	cloth chest robe
+7875759:Veilweaver's Trousers	cloth legs pants
 801135:Vein-Cover Bracers	mail wrist bracers
 337689:Veincrusher Gauntlets	plate hands gloves gauntlets
 337690:Veincrusher Gauntlets	plate hands gloves gauntlets
@@ -77094,6 +77686,8 @@ D[#D + 1] = [==[
 1130508:Vest of Wanton Deeds	leather chest
 457822:Vest of Welcome	leather chest
 538234:Vestal's Irrepressible Girdle	cloth waist belt
+5342333:Vestel's Scepter	mace 1h weapon
+5727063:Vestel's Thurible	offhand held
 135066:Vestia's Pauldrons of Inner Grace	cloth shoulder shoulders spaulders pauldrons
 133616:Vestige of Haldor	trinket
 1096106:Vestment of Illusory Might	mail chest robe
@@ -77759,6 +78353,11 @@ D[#D + 1] = [==[
 7241530:Villager's Forest Skirt	cosmetic legs pants
 7229477:Villager's Forest Tunic	cosmetic chest
 3994716:Villager's Labor Vest	shirt
+443347:Villager's Linen Cotte	cosmetic chest
+366995:Villager's Linen Leggings	cosmetic legs pants
+7651172:Villager's Linen Perch-Cap	cosmetic head helm helmet
+344802:Villager's Linen Skirt	cosmetic legs pants
+457772:Villager's Linen Slippers	cosmetic feet boots
 7241525:Villager's Seaside Belt	cosmetic waist belt
 7241527:Villager's Seaside Blouse	cosmetic chest
 7241529:Villager's Seaside Bonnet	cosmetic head helm helmet
@@ -77771,6 +78370,11 @@ D[#D + 1] = [==[
 7241526:Villager's Seaside Sabatons	cosmetic feet boots
 7241530:Villager's Seaside Skirt	cosmetic legs pants
 7229477:Villager's Seaside Tunic	cosmetic chest
+443347:Villager's Woolen Cotte	cosmetic chest
+366995:Villager's Woolen Leggings	cosmetic legs pants
+7651172:Villager's Woolen Perch-Cap	cosmetic head helm helmet
+344802:Villager's Woolen Skirt	cosmetic legs pants
+457772:Villager's Woolen Slippers	cosmetic feet boots
 3390735:Viller's Traveling Chain	mail waist belt
 2973322:Vim's Scalecrusher Belt	cloth waist belt
 2915282:Vim's Scalecrusher Chain	mail waist belt
@@ -79407,7 +80011,9 @@ D[#D + 1] = [==[
 132723:Warden's Hauberk	leather chest
 7350067:Warden's Leycrook	staff 2h weapon
 135493:Warden's Longbow	bow ranged weapon
-135056:Warden's Mantle	leather shoulder shoulders spaulders pauldrons
+135056:Warden's Mantle	leather shoulder shoulders spaulders pauldrons]==]
+
+D[#D + 1] = [==[
 1116558:Warden's Martial Greaves	leather legs pants
 1447613:Warden's Tabard	tabard
 132504:Warden's Waistband	leather waist belt
@@ -79427,6 +80033,7 @@ D[#D + 1] = [==[
 2451599:Wardenguard's Shoulderplates	plate shoulder shoulders spaulders pauldrons
 2316868:Wardenguard's Warboots	plate feet boots
 2316870:Wardenguard's Wristguards	plate wrist bracers
+8173575:Wardens' Pool of Judgment
 132402:Warder's Axe	axe 1h weapon
 132540:Warder's Boots	mail feet boots
 135654:Warder's Dagger	dagger weapon
@@ -80011,9 +80618,7 @@ D[#D + 1] = [==[
 1096098:Warmongering Gladiator's Linked Spaulders	mail shoulder shoulders spaulders pauldrons
 1096089:Warmongering Gladiator's Linked Waistband	mail waist belt
 1062855:Warmongering Gladiator's Longbow	bow ranged weapon
-1062611:Warmongering Gladiator's Mageblade	sword 1h weapon]==]
-
-D[#D + 1] = [==[
+1062611:Warmongering Gladiator's Mageblade	sword 1h weapon
 1096097:Warmongering Gladiator's Mail Armor	mail chest robe
 1096091:Warmongering Gladiator's Mail Footguards	mail feet boots
 1096094:Warmongering Gladiator's Mail Gauntlets	mail hands gloves gauntlets
@@ -80499,6 +81104,16 @@ D[#D + 1] = [==[
 132945:Wastewalker's Gauntlets	mail hands gloves gauntlets
 628676:Wastewalker's Sandblasted Drape	cloth back cloak cape
 132499:Wastewalker's Sash	cloth waist belt
+5345610:Wastewander Hunter's Bindings	cosmetic wrist bracers
+5345609:Wastewander Hunter's Boots	cosmetic feet boots
+5345612:Wastewander Hunter's Breastplate	cosmetic chest
+5345608:Wastewander Hunter's Cinch	cosmetic waist belt
+5345611:Wastewander Hunter's Cloak	cosmetic back cloak cape
+5345866:Wastewander Hunter's Dowser	cosmetic back cloak cape
+5345613:Wastewander Hunter's Grips	cosmetic hands gloves gauntlets
+5345615:Wastewander Hunter's Pants	cosmetic legs pants
+5345614:Wastewander Hunter's Rebreather	cosmetic head helm helmet
+5345607:Wastewander Hunter's Spaulders	cosmetic shoulder shoulders spaulders pauldrons
 5345610:Wastewander Tracker's Bindings	cosmetic wrist bracers
 5345609:Wastewander Tracker's Boots	cosmetic feet boots
 5345612:Wastewander Tracker's Breastplate	cosmetic chest
@@ -80750,6 +81365,7 @@ D[#D + 1] = [==[
 591167:Weaponmaster's Legplates	plate legs pants
 463455:Weaponseeker Bracers	plate wrist bracers
 7210540:Wearable Copper Pot Lid	cosmetic back cloak cape
+8292909:Wearable Winter Veil Wreath	cosmetic back cloak cape
 134955:Weather Beaten Buckler	shield offhand
 133133:Weather-Beaten Fishing Hat	cloth head helm helmet
 350647:Weather-Worn Boots	leather feet boots
@@ -81148,6 +81764,11 @@ D[#D + 1] = [==[
 135651:Wicked Throwing Dagger	thrown weapon
 133132:Wicked Witch's Hat	cloth head helm helmet
 7259237:Wickedweave Trousers	mail legs pants
+6663495:Wicker-Sage's Rune Blade	sword 2h weapon
+6452732:Wicker-Sage's Rune Claw	fist weapon
+6405947:Wicker-Sage's Rune Crook	staff 2h weapon
+6393156:Wicker-Sage's Rune Fetish	offhand held
+6420616:Wicker-Sage's Rune Slasher	sword 1h weapon
 1661331:Wickerbeast Mulcher	polearm 2h weapon
 6078425:Wickerbelt of Reclaiming Blight	leather waist belt
 1727708:Wickerthorn Stompers	plate feet boots
@@ -82014,6 +82635,8 @@ D[#D + 1] = [==[
 2059676:Windcaller's Down Handwraps	cloth hands gloves gauntlets
 132946:Windcaller's Gauntlets	mail hands gloves gauntlets
 134333:Windcaller's Orb	offhand held
+8526319:Windcarved Primal Blade	sword 2h weapon
+8526331:Windcarved Skull Basher	mace 2h weapon
 132606:Windchanneller's Bindings	cloth wrist bracers
 132558:Windchanneller's Boots	cloth feet boots
 132511:Windchanneller's Ceinture	cloth waist belt
@@ -82256,6 +82879,7 @@ D[#D + 1] = [==[
 5503430:Wings of the Blood Monarch	cosmetic back cloak cape
 7976401:Wings of the Dawnfire Phoenix	cosmetic back cloak cape
 5503430:Wings of the Emerald Monarch	cosmetic back cloak cape
+5503430:Wings of the Fae Courier	cosmetic back cloak cape
 6986559:Wings of the Mother Eagle	leather hands gloves gauntlets
 5503430:Wings of the Onyx Monarch	cosmetic back cloak cape
 5503430:Wings of the Pearlescent Monarch	cosmetic back cloak cape
@@ -82422,10 +83046,51 @@ D[#D + 1] = [==[
 1581148:Witch Doctor's Undervest	shirt
 135206:Witch Doctor's Wildstaff	staff 2h weapon
 1959498:Witch Hunter's Cape	cloth back cloak cape
+7684212:Witch Hunter's Forest Cinch	cosmetic waist belt
+7684214:Witch Hunter's Forest Drape	cosmetic back cloak cape
+7684215:Witch Hunter's Forest Grips	cosmetic hands gloves gauntlets
+7684216:Witch Hunter's Forest Hat	cosmetic head helm helmet
+7684218:Witch Hunter's Forest Jacket	cosmetic chest
+7684217:Witch Hunter's Forest Kilt	cosmetic legs pants
+7684219:Witch Hunter's Forest Mantle	cosmetic shoulder shoulders spaulders pauldrons
+7684217:Witch Hunter's Forest Pants	cosmetic legs pants
+7684213:Witch Hunter's Forest Striders	cosmetic feet boots
+7684218:Witch Hunter's Forest Vest	cosmetic chest
+7684212:Witch Hunter's Ivory Cinch	cosmetic waist belt
+7684214:Witch Hunter's Ivory Drape	cosmetic back cloak cape
+7684215:Witch Hunter's Ivory Grips	cosmetic hands gloves gauntlets
+7684216:Witch Hunter's Ivory Hat	cosmetic head helm helmet
+7684218:Witch Hunter's Ivory Jacket	cosmetic chest
+7684217:Witch Hunter's Ivory Kilt	cosmetic legs pants
+7684219:Witch Hunter's Ivory Mantle	cosmetic shoulder shoulders spaulders pauldrons
+7684217:Witch Hunter's Ivory Pants	cosmetic legs pants
+7684213:Witch Hunter's Ivory Striders	cosmetic feet boots
+7684218:Witch Hunter's Ivory Vest	cosmetic chest
+7684212:Witch Hunter's Sanguine Cinch	cosmetic waist belt
+7684214:Witch Hunter's Sanguine Drape	cosmetic back cloak cape
+7684215:Witch Hunter's Sanguine Grips	cosmetic hands gloves gauntlets
+7684216:Witch Hunter's Sanguine Hat	cosmetic head helm helmet
+7684218:Witch Hunter's Sanguine Jacket	cosmetic chest
+7684217:Witch Hunter's Sanguine Kilt	cosmetic legs pants
+7684219:Witch Hunter's Sanguine Mantle	cosmetic shoulder shoulders spaulders pauldrons
+7684217:Witch Hunter's Sanguine Pants	cosmetic legs pants
+7684213:Witch Hunter's Sanguine Striders	cosmetic feet boots
+7684218:Witch Hunter's Sanguine Vest	cosmetic chest
+7684212:Witch Hunter's Shadow Cinch	cosmetic waist belt
+7684214:Witch Hunter's Shadow Drape	cosmetic back cloak cape
+7684215:Witch Hunter's Shadow Grips	cosmetic hands gloves gauntlets
+7684216:Witch Hunter's Shadow Hat	cosmetic head helm helmet
+7684218:Witch Hunter's Shadow Jacket	cosmetic chest
+7684217:Witch Hunter's Shadow Kilt	cosmetic legs pants
+7684219:Witch Hunter's Shadow Mantle	cosmetic shoulder shoulders spaulders pauldrons
+7684217:Witch Hunter's Shadow Pants	cosmetic legs pants
+7684213:Witch Hunter's Shadow Striders	cosmetic feet boots
+7684218:Witch Hunter's Shadow Vest	cosmetic chest
 135474:Witch's Finger	offhand held
 369280:Witch-Hunter's Harvester	polearm 2h weapon
 2182692:Witch-Hunter's Shortsword	sword 1h weapon
 1627514:Witch-Hunter's Undercoat	shirt
+8490226:Witch-Scribe's Haunted Scroll	cosmetic back cloak cape
 135661:Witchblade	dagger weapon
 134582:Witchdoctor Leggings	leather legs pants
 134582:Witchdoctor Legwraps	mail legs pants
