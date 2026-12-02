@@ -1,5 +1,5 @@
--- Auto-generated from wago.tools db2 exports (build 12.1.7.71138). Do not edit by hand.
--- 84708 unique (name, icon) pairs. Updated daily by the iconsearch-module Lambda in PeaversAddonDataSupplier.
+-- Auto-generated from wago.tools db2 exports (build 12.1.7.71240). Do not edit by hand.
+-- 84709 unique (name, icon) pairs. Updated daily by the iconsearch-module Lambda in PeaversAddonDataSupplier.
 local _, addonTable = ...
 
 addonTable.ItemIconData = addonTable.ItemIconData or {}
@@ -41862,6 +41862,7 @@ D[#D + 1] = [==[
 6652491:Lavaborn Emerald Pants	cosmetic legs pants
 6652485:Lavaborn Emerald Treads	cosmetic feet boots
 6652489:Lavaborn Glove	cosmetic hands gloves gauntlets
+8145599:Lavaborn Great Blade	sword 2h weapon
 7868937:Lavaborn Helm	cosmetic head helm helmet
 6652492:Lavaborn Mantle	cosmetic shoulder shoulders spaulders pauldrons
 6652491:Lavaborn Pants	cosmetic legs pants
@@ -60008,10 +60009,10 @@ D[#D + 1] = [==[
 135028:Sandals
 4876755:Sandals of Ancient Fury	cloth feet boots
 795959:Sandals of Arcane Fury	cloth feet boots
-961485:Sandals of Arcane Mystery	cloth feet boots
-1601096:Sandals of Blind Absolution	cloth feet boots]==]
+961485:Sandals of Arcane Mystery	cloth feet boots]==]
 
 D[#D + 1] = [==[
+1601096:Sandals of Blind Absolution	cloth feet boots
 132571:Sandals of Broken Dreams	cloth feet boots
 132563:Sandals of Chaos Resolution	cloth feet boots
 341559:Sandals of Consecration	cloth feet boots
@@ -80010,10 +80011,10 @@ D[#D + 1] = [==[
 133047:Warden's Hammer	mace 1h weapon
 132723:Warden's Hauberk	leather chest
 7350067:Warden's Leycrook	staff 2h weapon
-135493:Warden's Longbow	bow ranged weapon
-135056:Warden's Mantle	leather shoulder shoulders spaulders pauldrons]==]
+135493:Warden's Longbow	bow ranged weapon]==]
 
 D[#D + 1] = [==[
+135056:Warden's Mantle	leather shoulder shoulders spaulders pauldrons
 1116558:Warden's Martial Greaves	leather legs pants
 1447613:Warden's Tabard	tabard
 132504:Warden's Waistband	leather waist belt
