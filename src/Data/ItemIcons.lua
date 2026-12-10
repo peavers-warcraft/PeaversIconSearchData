@@ -1,4 +1,4 @@
--- Auto-generated from wago.tools db2 exports (build 12.1.7.71368). Do not edit by hand.
+-- Auto-generated from wago.tools db2 exports (build 12.1.7.71401). Do not edit by hand.
 -- 84709 unique (name, icon) pairs. Updated daily by the iconsearch-module Lambda in PeaversAddonDataSupplier.
 local _, addonTable = ...
 
